@@ -1,0 +1,15 @@
+{
+  "case_id": "example-synthetic-001",
+  "title": "A Synthetic Study of Widget Calibration",
+  "audience": "lab meeting",
+  "duration_min": 8,
+  "materials": ["paper.pdf"],
+  "template": {"path": "template.pptx", "mode": "starter"},
+  "output_contract": {
+    "slides": 7,
+    "notes": true,
+    "format": "pptx,pdf",
+    "evidence_map": true,
+    "previews": true
+  }
+}

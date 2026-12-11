@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.1",
+  "deck_id": "example-synthetic-001",
+  "title": "A Synthetic Study of Widget Calibration",
+  "audience": "lab meeting",
+  "duration_min": 8,
+  "target_slides": 7,
+  "language": "en",
+  "template": {"path": "template.pptx", "mode": "starter"},
+  "style": {
+    "font_family": "Calibri",
+    "cjk_font_family": "Droid Sans Fallback",
+    "title_size": 28,
+    "body_size": 18,
+    "small_size": 12
+  },
+  "slides": [
+    {
+      "id": "s-title",
+      "layout": "title",
+      "role": "title",
+      "title": "A Synthetic Study of Widget Calibration",
+      "subtitle": "lab meeting · 8 min",
+      "notes": "Open with the question, not the title. This is a synthetic example, not a real result.",
+      "timing_s": 24
+    },
+    {
+      "id": "s-question",
+      "layout": "bullets",
+      "role": "question",
+      "title": "Can a fixed 10-day window reduce drift?",
+      "claim": "Widget calibration protocols differ, and the window length is unresolved.",
+      "bullets": [
+        "Widget calibration is important but protocol details differ.",
+        "We ask whether a fixed 10-day window reduces drift."
+      ],
+      "notes": "State the gap in one sentence. The question is about protocol, not a new mechanism.",
+      "timing_s": 75,
+      "source": {
+        "doc": "paper.pdf",
+        "page": 1,
+        "quote": "We ask whether a fixed 10-day window reduces drift."
+      },
+      "sources": [
+        {"doc": "paper.pdf", "page": 1, "quote": "Widget calibration is important but protocol details differ."},
+        {"doc": "paper.pdf", "page": 1, "quote": "We ask whether a fixed 10-day window reduces drift."}
+      ]
+    },
+    {
+      "id": "s-approach",
+      "layout": "bullets",
+      "role": "approach",
+      "title": "Approach: 24 runs, 10-day window, matched baseline",
+      "claim": "A synthetic controlled comparison with a fixed window.",
+      "bullets": [
+        "We ran 24 synthetic runs with a 10-day window and a rate of 0.01.",
+        "We compared calibration with an uncorrected baseline."
+      ],
+      "notes": "Explain the design choice and the control. Do not read the protocol.",
+      "timing_s": 75,
+      "source": {
+        "doc": "paper.pdf",
+        "page": 1,
+        "quote": "We ran 24 synthetic runs with a 10-day window and a rate of 0.01."
+      },
+      "sources": [
+        {"doc": "paper.pdf", "page": 1, "quote": "We ran 24 synthetic runs with a 10-day window and a rate of 0.01."},
+        {"doc": "paper.pdf", "page": 1, "quote": "We compared calibration with an uncorrected baseline."}
+      ]
+    },
+    {
+      "id": "s-result-1",
+      "layout": "bullets_figure",
+      "role": "result",
+      "title": "Calibration improved the synthetic score from 61.5% to 68.2%",
+      "claim": "Gain of 6.7 points at day 10.",
+      "bullets": [
+        "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline.",
+        "n = 24 runs; 95% CI 4.1 to 9.3 points."
+      ],
+      "notes": "Point to the figure, say the number and the interval, then interpret.",
+      "timing_s": 120,
+      "source": {
+        "doc": "paper.pdf",
+        "page": 2,
+        "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline"
+      },
+      "figures": [
+        {
+          "path": "figures/paper-p2-img1.png",
+          "label": "Figure 1",
+          "caption": "Figure 1. Synthetic score over the calibration window (n = 24 runs).",
+          "source": {
+            "doc": "paper.pdf",
+            "page": 2,
+            "caption": "Figure 1. Synthetic score over the calibration window (n = 24 runs)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-limitation",
+      "layout": "bullets",
+      "role": "limitation",
+      "title": "The evidence is limited to 24 synthetic runs",
+      "claim": "One synthetic group and a 20-day tested maximum.",
+      "bullets": [
+        "The study is limited to 24 runs and one synthetic group.",
+        "We did not test windows longer than 20 days."
+      ],
+      "notes": "Separate the claim from the caveat; invite the obvious objection.",
+      "timing_s": 60,
+      "source": {
+        "doc": "paper.pdf",
+        "page": 2,
+        "quote": "The study is limited to 24 runs and one synthetic group"
+      }
+    },
+    {
+      "id": "s-conclusion",
+      "layout": "bullets",
+      "role": "conclusion",
+      "title": "A fixed 10-day window helped in this synthetic setting",
+      "claim": "Future work must test longer windows.",
+      "bullets": [
+        "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%.",
+        "Future work should test longer windows."
+      ],
+      "notes": "Restate the single take-home claim and the evidence behind it.",
+      "timing_s": 45,
+      "source": {
+        "doc": "paper.pdf",
+        "page": 2,
+        "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%"
+      }
+    },
+    {
+      "id": "s-closing",
+      "layout": "closing",
+      "role": "qa",
+      "title": "Questions",
+      "subtitle": "Evidence map and speaker notes are in the deck.",
+      "notes": "Keep the evidence map open; answer from the cited page, not memory.",
+      "timing_s": 21
+    }
+  ],
+  "qna": [
+    "Why 10 days? -> Methods page 1; longer windows were not tested (Discussion page 2).",
+    "How large is the effect? -> 6.7 points, 95% CI 4.1-9.3 (Results page 2)."
+  ]
+}
